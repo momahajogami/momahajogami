@@ -25,6 +25,16 @@ The epic stripped to its bones — something true remains.
 
 ---
 
+## Chipsquirt
+
+Per-letter color tinting for HTML headers. Six color families, six animation
+modes, four language implementations. Named for Chip Kidd, who understood
+that design is not decoration.
+
+→ [live demo](https://momahajogami.github.io/chipsquirt/) · [source](https://github.com/momahajogami/chipsquirt)
+
+---
+
 ## The Vault
 
 A personal knowledge base spanning mathematics, physics, computer science,
@@ -51,7 +61,7 @@ mindmap
     Language
       Japanese
       French
-    Science and Society
+    Science & Society
 ```
 
 *Learning is not a talent — it's a practice.*
