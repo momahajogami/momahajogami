@@ -51,9 +51,7 @@ mindmap
     Language
       Japanese
       French
-    Science & Society
+    Science and Society
 ```
-
----
 
 *Learning is not a talent — it's a practice.*
